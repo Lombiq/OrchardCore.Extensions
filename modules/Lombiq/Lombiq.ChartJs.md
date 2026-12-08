@@ -25,7 +25,7 @@ pubDatetime: 2026-12-07T12:00:00Z
 features:
   - id: Lombiq.ChartJs
     name: "Lombiq Chart.js"
-    description: "Displays data as charts using Chart.js. Render the Chart shape with the `<chart>` tag helper by passing labels, datasets and optional Chart.js options."
+    description: "Displays data as charts using Chart.js. Render the Chart shape with the `<chart>` tag helper by passing labels, datasets and optional Chart.js options. Turn on the bundled chartjs-plugin-datalabels plugin to print each value directly on its bar, slice or point, with optional rounding and a suffix such as %."
     category: Content
     dependencies:
       - OrchardCore.Contents
